@@ -1,0 +1,99 @@
+:root {
+  color-scheme: dark;
+  --bg: #13121a;
+  --panel: #1c1a28;
+  --line: #383345;
+  --text: #f7f4ff;
+  --muted: #c3bdce;
+  --accent: #d3baff;
+  font: 100%/1.6 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); }
+a { color: var(--accent); text-underline-offset: .22em; overflow-wrap: anywhere; }
+a:hover { color: white; }
+a:focus { outline: 2px solid #e8d7ff; outline-offset: 4px; }
+.skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-200%); padding: .65rem; background: var(--panel); z-index: 1; }
+.skip:focus { transform: none; }
+.wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); }
+.bar, footer .wrap, nav, .links { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.4rem; }
+.bar, footer .wrap { justify-content: space-between; padding-block: .75rem; }
+.brand { font-size: 1.12rem; font-weight: 750; color: var(--text); text-decoration: none; }
+nav a, .brand, .links a { min-height: 2.75rem; display: inline-flex; align-items: center; }
+nav [aria-current=page] { text-decoration-thickness: .16em; }
+main { padding-block: clamp(2.4rem, 7vw, 6.5rem); }
+h1, h2, h3 { line-height: 1.1; margin: 0 0 .65em; letter-spacing: -.035em; }
+h1 { font-size: clamp(2.6rem, 8vw, 6rem); font-weight: 750; }
+h2 { font-size: clamp(1.55rem, 3vw, 2.25rem); }
+h3 { font-size: 1.25rem; }
+p { margin: 0 0 1rem; }
+.intro { color: var(--muted); font-size: clamp(1.08rem, 2vw, 1.35rem); max-width: 35rem; }
+.section { margin-top: clamp(2.5rem, 6vw, 5rem); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; padding: clamp(1rem, 3vw, 2rem); }
+.app-card, .hero { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 4vw, 4rem); align-items: center; }
+.apps, .features { display: grid; gap: 1rem; }
+.features { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.features p, .card p, footer, figcaption { color: var(--muted); }
+.features p:last-child { margin-bottom: 0; }
+.palette { margin: 0; min-width: 0; }
+.swatches { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); min-height: clamp(7rem, 18vw, 13rem); border-radius: .75rem; overflow: hidden; }
+.swatches span:nth-child(1) { background: #66518a; }
+.swatches span:nth-child(2) { background: #9c79cf; }
+.swatches span:nth-child(3) { background: #d7b6ff; }
+.swatches span:nth-child(4) { background: #edcadf; }
+.swatches span:nth-child(5) { background: #f7dfb3; }
+figcaption { margin-top: .55rem; font-size: .9rem; }
+.button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .45rem .95rem; border-radius: .5rem; text-decoration: none; font-weight: 700; background: var(--accent); color: #20172d; }
+.button:hover { background: white; color: #20172d; }
+.reading { max-width: 47rem; }
+.reading h1 { font-size: clamp(2.2rem, 6vw, 4rem); }
+.reading h2 { font-size: 1.5rem; margin-top: 1.8rem; }
+.draft { background: #292038; border: 1px solid #5d4975; border-radius: .65rem; padding: .85rem 1rem; margin-bottom: 1.6rem; }
+.pending { color: #f0ccff; }
+footer { border-top: 1px solid var(--line); font-size: .95rem; }
+footer p { margin: 0; }
+@media (max-width: 44rem) {
+  .app-card, .hero { grid-template-columns: 1fr; }
+  .bar, footer .wrap { column-gap: 1rem; }
+}
+
+/* SilverFox publisher identity. Product and legal content retain their existing styles. */
+header, footer {
+  background: #0c0b12;
+  border-color: #3a3150;
+}
+.brand, .publisher {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+}
+.brand { color: #f5f5f7; }
+.brand img, .publisher img { flex: 0 0 auto; }
+footer .publisher { color: #c0c0c8; }
+.publisher-home {
+  --bg: #0c0b12;
+  --text: #f5f5f7;
+  --muted: #c0c0c8;
+}
+.publisher-home main { padding-block-start: clamp(2rem, 5vw, 4.5rem); }
+.publisher-hero h1 { font-size: clamp(2.5rem, 5.2vw, 4.75rem); margin-block-end: .38em; }
+.publisher-hero { gap: clamp(1.25rem, 5vw, 5rem); }
+.publisher-logo {
+  display: block;
+  width: min(100%, 24rem);
+  height: auto;
+  justify-self: center;
+  /* Fade the empty raster padding only. The artwork starts inside the opaque area. */
+  mask-image:
+    linear-gradient(to right, transparent, black 12%, black 88%, transparent),
+    linear-gradient(to bottom, transparent, black 12%, black 88%, transparent);
+  mask-composite: intersect;
+}
+.publisher-home .intro { margin-block-end: 0; }
+@media (max-width: 44rem) {
+  .publisher-home main { padding-block-start: 1.65rem; }
+  .publisher-hero { gap: .85rem; }
+  .publisher-logo { width: min(100%, 14rem); }
+  .publisher-home .section { margin-block-start: 1.35rem; }
+}
