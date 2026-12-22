@@ -1,29 +1,20 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SilverFox App Studio crafts thoughtful mobile apps for iOS and Android.">
-  <title>SilverFox App Studio</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/silverfox/silverfox-favicon-32.png">
-  <link rel="icon" type="image/png" sizes="64x64" href="assets/silverfox/silverfox-favicon-64.png">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="hero.css">
-  <script src="hero.js" defer></script>
-</head>
-<body class="publisher-home">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><div class="wrap bar">
-    <a class="brand" href="index.html"><img src="assets/silverfox/silverfox-publisher-icon-96.webp" width="36" height="36" alt=""><span>SilverFox Apps</span></a>
-    <nav aria-label="Main navigation">
-      <a href="index.html#apps">Apps</a>
-      <a href="paletrix/index.html">Paletrix</a>
-    </nav>
-  </div></header>
-  <main id="main">
-    <section class="studio-hero" aria-labelledby="studio-headline">
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; base-uri 'none'; script-src 'self'">
+
+<title>SilverFox App Studio | SilverFox Apps</title>
+<meta name="description" content="Meet SilverFox, an independent studio building thoughtful iOS and Android apps. Discover our applications, our design process and how to get in touch.">
+<meta property="og:type" content="website"><meta property="og:title" content="SilverFox App Studio">
+<meta property="og:description" content="Meet SilverFox, an independent studio building thoughtful iOS and Android apps. Discover our applications, our design process and how to get in touch."><meta property="og:image" content="https://silverfox-source.github.io/silverfox-apps/assets/silverfox/silverfox-primary-dark-960.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/silverfox/silverfox-favicon-32.png"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="design.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="hero.css"><link rel="stylesheet" href="home.css"><script defer src="hero.js"></script><link rel="canonical" href="https://silverfox-source.github.io/silverfox-apps/"><meta property="og:url" content="https://silverfox-source.github.io/silverfox-apps/"></head>
+<body class="bold publisher-home" style="--product:#d3baff">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="./"><img src="assets/silverfox/silverfox-publisher-icon-96.webp" width="36" height="36" alt="">SilverFox Apps</a><nav aria-label="Main"><a href="./#apps">Apps</a><a href="./#studio">Studio</a><a href="support/">Support</a><a href="contact/">Contact</a></nav></div></header>
+<main id="main" class=""><section class="studio-hero" aria-labelledby="studio-headline">
       <picture class="studio-backdrop" aria-hidden="true">
-        <source media="(max-width: 44rem)" srcset="assets/silverfox/silverfox-background-960.webp">
+        <source media="(max-width: 44rem)" srcset="assets/silverfox/silverfox-background-960.webp ">
         <img src="assets/silverfox/silverfox-background-1672.webp" width="1672" height="941" alt="">
       </picture>
       <div class="studio-space" aria-hidden="true">
@@ -36,7 +27,7 @@
         <div class="studio-copy">
           <p class="studio-eyebrow">Independent App Studio</p>
           <h1 id="studio-headline">Designed with purpose.<br><span class="studio-headline-accent">Built for everyday.</span></h1>
-          <p class="studio-description">Thoughtfully crafted mobile apps that make everyday experiences simpler, smarter and more creative.</p>
+          <p class="studio-description">We build iOS and Android apps for the small tasks that interrupt creative work. Start with Paletrix and turn a photo into a palette.</p>
           <a class="button studio-cta" href="#apps">Explore our apps</a>
           <p class="studio-platforms">iOS · Android · Independent by design</p>
         </div>
@@ -50,9 +41,7 @@
             <div class="studio-tilt">
               <picture>
                 <source type="image/webp"
-                  srcset="assets/silverfox/silverfox-fox-head-480.webp 480w,
-                          assets/silverfox/silverfox-fox-head-800.webp 800w,
-                          assets/silverfox/silverfox-fox-head-1312.webp 1312w"
+                  srcset="assets/silverfox/silverfox-fox-head-480.webp 480w, assets/silverfox/silverfox-fox-head-800.webp 800w, assets/silverfox/silverfox-fox-head-1312.webp 1312w"
                   sizes="(max-width: 44rem) min(calc(96.46vw - 2.4115rem), 25.44rem),
                          calc((min(100vw - 2.5rem, 72rem) - clamp(.85rem, 3vw, 2.5rem)) * .5835)">
                 <img class="studio-logo" src="assets/silverfox/silverfox-fox-head.png"
@@ -70,24 +59,108 @@
         <span class="studio-chevrons" aria-hidden="true"><i></i><i></i></span>
       </a>
       <button class="studio-motion" type="button" hidden>Pause motion</button>
-    </section>
-    <div class="wrap studio-apps">
-      <section id="apps" class="section" aria-labelledby="apps-title">
-      <h2 id="apps-title">Apps</h2>
-      <div class="apps"><article class="card app-card">
-        <div>
-          <h3>Paletrix</h3>
-          <p>Make color palettes, create gradients, and check contrast.</p>
-          <a class="button" href="paletrix/index.html">Explore Paletrix</a>
-        </div>
-        <figure class="palette">
-        <div class="swatches" role="img" aria-label="Five color swatches from violet through pale gold"><span></span><span></span><span></span><span></span><span></span></div>
-        <figcaption>Example five-color palette</figcaption>
-      </figure>
-      </article></div>
-    </section>
+    </section><div class="narrative wrap">
+  <section id="studio" class="opening">
+    <div>
+      <p class="kicker">Who we are</p>
+      <h2>Small studio.<br><em>Meaningful ideas.</em></h2>
+      <p>SilverFox is an independent mobile app studio. We look for the small frustrations that come up again and again, then build tools that make those moments easier.</p>
+      <p>Our first app began with a familiar question. How do you take a color you love in a photo and use it in a design?</p>
     </div>
-  </main>
-  <footer><div class="wrap"><p class="publisher"><img src="assets/silverfox/silverfox-publisher-icon-96.webp" width="36" height="36" alt=""><span>SilverFox Apps</span></p><p><a href="mailto:silverfoxappstudio@gmail.com">silverfoxappstudio@gmail.com</a></p></div></footer>
-</body>
-</html>
+    <svg class="flight" viewBox="0 0 480 320" aria-hidden="true">
+      <defs>
+        <linearGradient id="silver" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".46" stop-color="#b0a7c7"/><stop offset=".65" stop-color="#faf8ff"/><stop offset="1" stop-color="#686473"/></linearGradient>
+        <linearGradient id="wing" x2=".55" y2="1"><stop stop-color="#dad1ed"/><stop offset=".57" stop-color="#77679c"/><stop offset="1" stop-color="#262033"/></linearGradient>
+      </defs>
+      <g fill="none" stroke="#b48cff" stroke-opacity=".35" transform="rotate(-21 240 160)">
+        <ellipse cx="240" cy="160" rx="226" ry="82"/><ellipse cx="240" cy="160" rx="203" ry="126" stroke-dasharray="2 7"/>
+        <ellipse cx="240" cy="160" rx="159" ry="54"/>
+        <circle cx="14" cy="160" r="4" fill="#ebdaff"/><circle cx="399" cy="160" r="3" fill="#fff"/>
+      </g>
+      <path d="M37 291Q129 289 204 213" stroke="#cdb3ff" stroke-dasharray="5 6" fill="none"/>
+      <path d="M99 143 398 46 201 175Z" fill="url(#silver)"/>
+      <path d="M201 175 398 46 216 234Z" fill="#615674"/>
+      <path d="M216 234 398 46 234 184Z" fill="#c69cff"/>
+      <path d="M234 184 398 46 318 242Z" fill="url(#wing)" stroke="#d3c7ef"/>
+      <path d="M99 143 398 46 201 175" fill="none" stroke="white"/>
+      <path d="m128 66 3 12 12 3-12 3-3 12-3-12-12-3 12-3zm253 144 2 7 7 2-7 2-2 7-2-7-7-2 7-2z" fill="#e1ceff"/>
+    </svg>
+  </section>
+  <section id="apps">
+    <h2 id="apps-title">Our applications</h2>
+    <article class="release" style="--product:#e2c1ff">
+    <div><div class="identity"><h3>Paletrix</h3></div>
+    <p>A pocket color toolkit. Pull a palette from a photo, blend a gradient and check text contrast before you share your design.</p><a class="button" href="paletrix/">Discover Paletrix <span aria-hidden="true">↗</span></a></div>
+    <div class="swatches" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div></article>
+  </section>
+  <section class="beliefs">
+    <div><p class="kicker">Our philosophy</p><h2>Good software starts with a <em>real need.</em></h2></div>
+    <dl>
+      <div><dt>Purpose before features</dt><dd>We ask what someone wants to finish before deciding what belongs on the screen.</dd></div>
+      <div><dt>The details matter</dt><dd>A clear label or a preview before sharing can save a second guess.</dd></div>
+      <div><dt>Keep the next step obvious</dt><dd>Everyday actions should be easy to find, even the first time you open an app.</dd></div>
+      <div><dt>Respect people’s privacy</dt><dd>We question what data a feature really needs and how to explain that choice clearly.</dd></div>
+      <div><dt>Keep improving</dt><dd>When someone tells us a step feels awkward, we go back and try it their way.</dd></div>
+    </dl>
+  </section>
+  <section class="process">
+    <p class="kicker">From first sketch to feedback</p>
+    <h2>How we build</h2>
+    <p>Follow a feature from the first question to the next release. Open each step for an example.</p>
+    <ol>
+      <li><details><summary><svg aria-hidden="true" viewBox="0 0 40 40"><circle cx="17" cy="17" r="11"/><path d="m25 25 10 10M12 17h10m-5-5v10"/></svg><span>Discover</span><small>We look for a task people keep repeating.</small></summary>
+      <p>How many steps does it take to reuse a color from a photo?</p></details></li>
+      <li><details><summary><svg aria-hidden="true" viewBox="0 0 40 40"><path d="m6 34 3-10L29 4l7 7-20 20zM9 24l7 7m8-22 7 7"/></svg><span>Design</span><small>We sketch the shortest path and prototype it.</small></summary>
+      <p>Can you pick a shade and see what you selected in one glance?</p></details></li>
+      <li><details><summary><svg aria-hidden="true" viewBox="0 0 40 40"><path d="m4 13 16-8 16 8-16 8zM4 20l16 8 16-8M4 27l16 8 16-8"/></svg><span>Build</span><small>We connect the prototype to the tools on your phone.</small></summary>
+      <p>We make it possible to open a photo and copy a color code without switching apps.</p></details></li>
+      <li><details><summary><svg aria-hidden="true" viewBox="0 0 40 40"><rect x="9" y="3" width="22" height="34" rx="5"/><path d="m14 19 4 4 8-8M18 32h4"/></svg><span>Test</span><small>We try the flow on real devices.</small></summary>
+      <p>Can a thumb reach the control? Is the selected color still visible on a small screen?</p></details></li>
+      <li><details><summary><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M34 18A14 14 0 0 0 8 12l-2 4m0-10v10h10M6 22a14 14 0 0 0 26 6l2-4m0 10V24H24"/></svg><span>Improve</span><small>We revisit rough spots people tell us about.</small></summary>
+      <p>If a picker feels imprecise, we try a different interaction and test it again.</p></details></li>
+    </ol>
+  </section>
+  <section class="platforms" aria-labelledby="platforms-heading">
+    <p class="kicker">Our platforms</p>
+    <h2 id="platforms-heading">Two platforms. <em>One philosophy.</em></h2>
+    <div class="platform-pair">
+      <article>
+        <svg aria-hidden="true" viewBox="0 0 96 80">
+          <defs><linearGradient id="foil" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#9787bd"/><stop offset=".78" stop-color="#f2edff"/><stop offset="1" stop-color="#9286a7"/></linearGradient></defs>
+          <g stroke="url(#foil)" stroke-width="1.6" stroke-linejoin="round">
+            <path fill="#392f55" d="M7 51 48 30 89 51 48 73Z"/>
+            <path fill="#7964a7" d="M7 38 48 17 89 38 48 60Z"/>
+            <path fill="url(#foil)" d="M7 25 48 4 89 25 48 47Z"/>
+          </g>
+          <path fill="#fff" opacity=".55" d="M7 25 48 4 48 47Z"/>
+        </svg>
+        <h3>For iOS</h3>
+        <p>We design around familiar gestures and the built-in share sheet, so you can move your work between apps with ease.</p>
+        <small>App Store</small>
+      </article>
+      <article>
+        <svg aria-hidden="true" viewBox="0 0 96 80">
+          <g fill="none" stroke="url(#foil)" stroke-width="2">
+            <ellipse cx="48" cy="40" rx="43" ry="17" transform="rotate(-36 48 40)"/>
+            <ellipse cx="48" cy="40" rx="43" ry="17" transform="rotate(36 48 40)"/>
+          </g>
+          <circle cx="48" cy="40" r="15" fill="url(#foil)"/>
+          <circle cx="82" cy="14" r="4" fill="#e1ceff"/>
+        </svg>
+        <h3>For Android™</h3>
+        <p>We plan for different screen sizes and ways to navigate, so the controls you need stay easy to find and reach.</p>
+        <small>Google Play</small>
+      </article>
+    </div>
+    <p class="platform-note">We’ll link to each app’s store listing once it’s verified.</p>
+    <small>App Store is a service mark of Apple Inc. Android and Google Play are trademarks of Google LLC.</small>
+  </section>
+  <section class="connect">
+    <p class="kicker">Let’s connect</p><h2>Better apps begin with <em>a conversation.</em></h2>
+    <p>What would you make easier? Share an idea, tell us where you got stuck or ask for help with an app.</p>
+    <div class="links"><a class="button" href="contact/">Contact SilverFox</a><a href="contact/?app=studio&amp;category=idea">Suggest a feature</a><a href="contact/?category=technical">Request support</a></div>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><div><a class="brand" href="./"><img src="assets/silverfox/silverfox-publisher-icon-96.webp" width="36" height="36" alt="">SilverFox Apps</a><p>Independent apps for iOS and Android</p><a href="mailto:silverfoxappstudio@gmail.com">silverfoxappstudio@gmail.com</a></div><div><a href="contact/">Contact</a><a href="support/">All support</a><a href="privacy/">Website privacy</a></div><div><a href="paletrix/">Paletrix</a><a href="paletrix/support/">Help &amp; Support</a><a href="paletrix/privacy/">Privacy Policy</a><a href="paletrix/terms/">Terms of Use</a></div></div></footer>
+</body></html>
