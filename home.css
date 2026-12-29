@@ -30,6 +30,11 @@
 .process ol {list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.6rem;margin:2.7rem 0 0;background:linear-gradient(90deg,#544365,#cfa9ff,#544365) left 2rem / 85% 1px no-repeat}
 .process details {border:0}
 .process summary {display:block;list-style:none;font-size:clamp(1.1rem,1.6vw,1.38rem);padding:0 0 .75rem;color:var(--text)}
+.process h2 {margin-bottom:.35em}
+/* Keep the whole disclosure clickable. Mark just its icon and label on keyboard focus. */
+.process summary:focus {outline:none}
+.process summary:focus-visible svg {outline:3px solid #e8d7ff;outline-offset:3px}
+.process summary:focus-visible span {text-decoration:underline;text-underline-offset:.2em}
 .process summary::-webkit-details-marker {display:none}
 .process summary span::after {content:"+" / "";font-weight:400;color:var(--accent);margin-left:.5rem}
 .process details[open] summary span::after {content:"−" / ""}
@@ -80,3 +85,16 @@
 
 .process summary small {display:block;font-size:1rem;font-weight:400;color:var(--muted);margin-top:.45rem}
 .process details p:not(.kicker) {color:#dfcaff}
+
+/* Lead with the first app and its own palette. */
+.narrative #apps {padding-top:var(--space)}
+#apps .release {border:none;grid-template-columns:1fr 1fr;gap:4%;background:linear-gradient(112deg,#251b3b,#423266 53%,#afa4e3)}
+.release .composition {width:min(95%,23rem);background:none}
+.release .composition::before {display:none}
+.release .composition .device {border-radius:clamp(.95rem,2vw,1.65rem)}
+.release .identity h3 {font-size:clamp(2.4rem,4vw,3.8rem)}
+.narrative .release p {color:#f2ecff;max-width:34ch;font-size:1.15rem}
+@media(max-width:44rem){
+ #apps .release {grid-template-columns:1fr;gap:1.5rem;background:linear-gradient(165deg,#251b3b,#413165 52%,#afa4e3)}
+ .release .composition {width:min(100%,19rem)}
+}
